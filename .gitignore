@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# Never commit user data or secrets
+config.json
+state.json
+*.session
+*.session-journal
+*.db
+bot.log
+data/
+people/
